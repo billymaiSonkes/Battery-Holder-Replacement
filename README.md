@@ -1,2 +1,4 @@
 # Battery-Holder-Replacement
 TONO-Pen AVIA CR 2032 battery holder replacement (Commissioned by Cousin)
+
+My cousin came to me with this commission for a TONO-Pen AVIA CR 2032 battery holder replacement for his friends TONO-Pen, a device used to measure fluid pressure in the eye. The original battery holder welded the batteries to the casing, making it virtually impossible to replace batteries. I reversed engineered the original case for the batteries in order to get proper dimensions for a new casing that fit nearly identical to the original. The is made of two halves with two peg inserts that join each sit with a minor interference fit. I also cut out enough area to hold a PCB and conductive metal casing my cousin made to power the pen. In addition to the features form the original battery holder, I added new ones like slits and indentations on the surface of the casing to allow for the battery casing to be removed.
